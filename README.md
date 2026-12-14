@@ -65,8 +65,6 @@ Developed collaboratively as part of the Mobile Application Programming course a
 - Fatimah Ameen Almomen
 - Fatimah Ali Alzayer
 
-Original team repository: [KhoKhoo/ExpiryGuard](https://github.com/KhoKhoo/ExpiryGuard).
-
 ## Future improvements
 
 - Arabic and multilingual support.
