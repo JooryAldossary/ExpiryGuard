@@ -55,17 +55,17 @@ The final Android Studio source files and presentation PDF are being prepared fo
 
 The team's Firebase configuration is intentionally not included in the public portfolio.
 
-## Team and attribution
+## Contributors
 
-ExpiryGuard is a collaborative university project, not an individual project.
+Developed collaboratively as part of the Mobile Application Programming course at Imam Abdulrahman Bin Faisal University.
 
-- Kholod Alawi Alattas — Team leader
-- Ameera Jaber Alrashdi
 - Joory Ali Aldossary
+- Kholod Alawi Alattas
+- Ameera Jaber Alrashdi
 - Fatimah Ameen Almomen
 - Fatimah Ali Alzayer
 
-This repository is Joory's personal portfolio entry for the team project. Original team repository: [KhoKhoo/ExpiryGuard](https://github.com/KhoKhoo/ExpiryGuard).
+Original team repository: [KhoKhoo/ExpiryGuard](https://github.com/KhoKhoo/ExpiryGuard).
 
 ## Future improvements
 
