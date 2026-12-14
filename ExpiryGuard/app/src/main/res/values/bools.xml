@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Home tagline under "My products": hidden on short screens to leave room for the list -->
+    <bool name="show_home_tagline">false</bool>
+</resources>

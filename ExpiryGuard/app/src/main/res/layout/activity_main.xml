@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- App bar -->
+        <LinearLayout
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="20dp"
+            android:paddingEnd="8dp">
+
+            <ImageView
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:background="@drawable/bg_logo_small"
+                android:importantForAccessibility="no"
+                android:padding="7dp"
+                android:src="@drawable/ic_shield"
+                app:tint="@color/primary" />
+
+            <TextView
+                style="@style/EG.SectionHeader"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:text="@string/app_name" />
+
+            <ImageButton
+                android:id="@+id/btnSettings"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_ripple_circle"
+                android:contentDescription="@string/settings"
+                android:src="@drawable/ic_sliders"
+                android:tooltipText="@string/settings"
+                app:tint="@color/text_main" />
+        </LinearLayout>
+
+        <!-- Screen heading; the tagline is shown only when the screen is tall enough -->
+        <TextView
+            android:id="@+id/tvHomeTitle"
+            style="@style/EG.Headline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:accessibilityHeading="true"
+            android:text="@string/my_products" />
+
+        <TextView
+            android:id="@+id/tvHomeTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/EG.Body"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:text="@string/tagline"
+            android:visibility="gone" />
+
+        <!-- Cloud sync status (cloud mode only; text, colour, icon and retry are set in code) -->
+        <TextView
+            android:id="@+id/tvSyncState"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="20dp"
+            android:background="@drawable/bg_sync_chip"
+            android:drawablePadding="6dp"
+            android:gravity="center_vertical"
+            android:minHeight="32dp"
+            android:paddingStart="10dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="12dp"
+            android:paddingBottom="4dp"
+            android:textColor="@color/text_muted"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="8dp">
+
+            <EditText
+                android:id="@+id/etSearch"
+                style="@style/EG.Field.Icon"
+                android:drawableStart="@drawable/ic_search"
+                android:hint="@string/search_products"
+                android:imeOptions="actionSearch"
+                android:inputType="text"
+                android:paddingEnd="52dp" />
+
+            <!-- Shown only while the search field has text -->
+            <ImageButton
+                android:id="@+id/btnClearSearch"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="end|center_vertical"
+                android:layout_marginEnd="2dp"
+                android:background="@drawable/bg_ripple_circle"
+                android:contentDescription="@string/clear_search"
+                android:padding="14dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_close"
+                android:visibility="gone"
+                app:tint="@color/text_muted" />
+        </FrameLayout>
+
+        <!-- Status tiles + Category / Sort buttons -->
+        <androidx.fragment.app.FragmentContainerView
+            android:id="@+id/filterFragment"
+            android:name="com.expiryguard.app.FilterFragment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvProducts"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:paddingStart="20dp"
+                android:paddingTop="4dp"
+                android:paddingEnd="20dp"
+                android:paddingBottom="104dp" />
+
+            <TextView
+                android:id="@+id/tvEmpty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:drawablePadding="12dp"
+                android:drawableTint="@color/icon_muted"
+                android:lineSpacingMultiplier="1.2"
+                android:paddingStart="40dp"
+                android:paddingEnd="40dp"
+                android:text="@string/empty_no_products"
+                android:textColor="@color/text_muted"
+                android:textSize="16sp"
+                android:visibility="gone" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/fabAdd"
+        android:layout_width="wrap_content"
+        android:layout_height="56dp"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp"
+        android:text="@string/add_product"
+        android:textAllCaps="false"
+        android:contentDescription="@string/add_product"
+        android:textColor="@color/fab_text"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/fab_bg"
+        app:elevation="3dp"
+        app:icon="@drawable/ic_plus"
+        app:iconTint="@color/fab_text"
+        app:shapeAppearanceOverlay="@style/ShapeAppearance.EG.Pill" />
+</FrameLayout>

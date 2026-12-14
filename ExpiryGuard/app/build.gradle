@@ -1,0 +1,45 @@
+plugins {
+    id 'com.android.application'
+}
+
+def cloudConfigured = file('google-services.json').exists()
+if (cloudConfigured) {
+    apply plugin: 'com.google.gms.google-services'
+}
+
+android {
+    namespace 'com.expiryguard.app'
+    compileSdk 34
+    buildFeatures { buildConfig true }
+
+    defaultConfig {
+        applicationId "com.expiryguard.app"
+        minSdk 26
+        targetSdk 34
+        versionCode 3
+        versionName "1.2"
+        buildConfigField "boolean", "CLOUD_ENABLED", cloudConfigured.toString()
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // Pinned to the original project's SDK 34 / AGP 8.5 toolchain.
+    implementation platform('com.google.firebase:firebase-bom:33.5.1')
+    implementation 'com.google.firebase:firebase-auth'
+    implementation 'com.google.firebase:firebase-firestore'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+    implementation 'androidx.fragment:fragment:1.6.2'
+    implementation 'androidx.activity:activity:1.8.2'
+}

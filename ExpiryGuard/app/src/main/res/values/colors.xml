@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warm Paper palette: cream paper, dark brown ink, one terracotta accent -->
+    <color name="primary">#B5532A</color>
+    <color name="primary_dark">#8F3F1E</color>
+    <color name="primary_light">#F1DFD2</color>
+    <color name="fab_bg">#2A2118</color>
+    <color name="background">#F5EFE4</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_main">#2A2118</color>
+    <color name="text_muted">#6B5B49</color>
+    <color name="card_border">#D9CDB8</color>
+    <color name="control_border">#CBBDA5</color>
+    <color name="field_border">#8C7B66</color>
+    <color name="outline_green">#B9A98F</color>
+    <color name="safe_bg">#E3EBD6</color>
+    <color name="safe_text">#3F5F2F</color>
+    <color name="soon_bg">#F6DDCB</color>
+    <color name="soon_text">#9A4217</color>
+    <color name="expired_bg">#EFCFC8</color>
+    <color name="expired_text">#8E2B1B</color>
+    <color name="error">#A8321E</color>
+    <!-- Splash text sits on the paper background -->
+    <color name="splash_sub">#6B5B49</color>
+    <color name="scrim">#732A2118</color>
+    <!-- Category colours (earthy, distinct from the status colours) -->
+    <color name="food_bg">#F3E3D3</color>
+    <color name="food_fg">#8A4B1F</color>
+    <color name="med_bg">#DDE6EC</color>
+    <color name="med_fg">#36566E</color>
+    <color name="cos_bg">#EBDDE6</color>
+    <color name="cos_fg">#7A3F61</color>
+    <color name="skin_bg">#DCE9E2</color>
+    <color name="skin_fg">#2F6A55</color>
+    <color name="other_bg">#E6DFD2</color>
+    <color name="other_fg">#5E5346</color>
+    <!-- Neutral frame behind product photos -->
+    <color name="photo_frame_bg">#E3D9C6</color>
+    <color name="handle">#C9BBA2</color>
+    <!-- Cloud sync status on Home (cloud mode only) -->
+    <color name="sync_ok">#4C6B3C</color>
+    <color name="sync_offline">#9A5B12</color>
+    <color name="sync_neutral">#6B5B49</color>
+    <color name="sync_failed">#A8321E</color>
+    <!-- Surfaces -->
+    <color name="surface">#FBF7EF</color>
+    <color name="surface_muted">#EBE2D0</color>
+    <color name="surface_open">#EFE6D5</color>
+    <color name="icon_muted">#7A6A58</color>
+    <color name="fab_text">#F5EFE4</color>
+    <color name="tile_icon_bg">#B3FFFFFF</color>
+    <!-- Home status strip: fill when the filter is active, accent line, label colour -->
+    <color name="card_safe_bg">#E9EEDD</color>
+    <color name="card_safe_band">#4C6B3C</color>
+    <color name="card_safe_label">#3F5F2F</color>
+    <color name="card_soon_bg">#F8E6D8</color>
+    <color name="card_soon_band">#B5532A</color>
+    <color name="card_soon_label">#9A4217</color>
+    <color name="card_expired_bg">#F3DAD4</color>
+    <color name="card_expired_band">#8E2B1B</color>
+    <color name="card_expired_label">#8E2B1B</color>
+</resources>

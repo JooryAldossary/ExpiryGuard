@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status label: small outlined tag, like a rubber stamp -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/soon_bg" />
+    <stroke android:width="1dp" android:color="@color/soon_text" />
+    <corners android:radius="4dp" />
+</shape>

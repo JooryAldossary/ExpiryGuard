@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ExpiryGuard</string>
+    <string name="loading">Loading…</string>
+
+    <!-- Home -->
+    <string name="settings">Settings</string>
+    <string name="safe">Safe</string>
+    <string name="expiring_soon">Expiring soon</string>
+    <string name="expired">Expired</string>
+    <string name="category_all_button">Category: All</string>
+    <string name="sort_prefix">Sort: %1$s</string>
+    <string name="sort_soonest_short">Soonest</string>
+    <string name="sort_latest_short">Latest</string>
+    <string name="sort_az_short">A to Z</string>
+    <string name="sort_za_short">Z to A</string>
+    <string name="add_product">Add product</string>
+    <string name="empty_no_products">No products yet. Tap Add product to start.</string>
+    <string name="empty_no_match">No matching products found.</string>
+    <string name="edit">Edit</string>
+    <string name="details">Details</string>
+    <string name="delete">Delete</string>
+    <string name="view_photo_of">View photo of %1$s</string>
+
+    <!-- Sheets -->
+    <string name="sort_by">Sort by</string>
+    <string name="sort_soonest">Soonest to expire</string>
+    <string name="sort_latest">Latest to expire</string>
+    <string name="sort_az">Name A to Z</string>
+    <string name="sort_za">Name Z to A</string>
+    <string name="category">Category</string>
+    <string name="all_categories">All categories</string>
+    <string name="cat_food">Food &amp; beverages</string>
+    <string name="cat_cosmetics">Cosmetics</string>
+    <string name="cat_medication">Medications</string>
+    <string name="cat_skincare">Skin care</string>
+    <string name="cat_other">Other</string>
+
+    <!-- Add / Edit -->
+    <string name="title_add">Add product</string>
+    <string name="title_edit">Edit product</string>
+    <string name="back">Back</string>
+    <string name="no_photo_yet">No photo yet</string>
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="product_name">Product name</string>
+    <string name="product_name_hint">e.g. Orange juice</string>
+    <string name="expiration_date">Expiration date</string>
+    <string name="choose_date_hint">Choose a date</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="err_name">Enter a product name.</string>
+    <string name="err_date_empty">Choose an expiration date.</string>
+    <string name="err_date_past">This date has passed. Choose today or a later date.</string>
+    <string name="msg_saved">Product saved</string>
+    <string name="msg_changes_saved">Changes saved</string>
+    <string name="msg_no_camera">No camera app found</string>
+    <string name="msg_no_gallery">No gallery app found</string>
+    <string name="msg_photo_failed">Could not load the photo</string>
+
+    <!-- Details -->
+    <string name="product_details">Product details</string>
+    <string name="label_category">Category</string>
+    <string name="label_expiration_date">Expiration date</string>
+    <string name="label_photo">Photo</string>
+    <string name="photo_attached">Attached</string>
+    <string name="photo_none">None</string>
+    <string name="msg_deleted">Product deleted</string>
+
+    <!-- Dialogs -->
+    <string name="delete_title">Delete product?</string>
+    <string name="delete_message">%1$s will be removed from the list.</string>
+    <string name="close">Close</string>
+    <string name="no_photo_message">No photo added for this product yet. Tap Edit to add one.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="notif_title">Expiry notifications</string>
+    <string name="notif_desc">Get a reminder before products expire</string>
+    <string name="notifications_on">Notifications on</string>
+    <string name="notifications_off">Notifications off</string>
+    <string name="warn_title">Warn me before</string>
+    <string name="warn_desc">Also sets what counts as Expiring soon</string>
+    <string name="days_label">days</string>
+    <string name="fewer_days">Fewer days</string>
+    <string name="more_days">More days</string>
+    <string name="time_title">Daily reminder time</string>
+    <string name="time_desc">Choose when to receive expiration reminders.</string>
+    <string name="time_picker_desc">Daily reminder time, %1$s. Tap to change.</string>
+    <string name="send_test">Send a test notification</string>
+    <string name="msg_check_set">Daily reminder set for %1$s</string>
+
+    <!-- Notification -->
+    <string name="channel_name">Expiry reminders</string>
+    <string name="channel_desc">Daily reminder about products that need attention</string>
+    <string name="notif_one">1 product needs attention</string>
+    <string name="notif_many">%1$d products need attention</string>
+    <string name="notif_more">+ %1$d more</string>
+
+    <!-- Login / Sign up -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Log in to see your products</string>
+    <string name="signup_title">Create account</string>
+    <string name="signup_subtitle">Your products are saved on this phone, under your account</string>
+    <string name="label_full_name">Full name</string>
+    <string name="label_email">Email</string>
+    <string name="label_password">Password</string>
+    <string name="label_confirm_password">Confirm password</string>
+    <string name="hint_full_name">Your name</string>
+    <string name="hint_email">name@example.com</string>
+    <string name="hint_password">At least 6 characters</string>
+    <string name="btn_login">Log in</string>
+    <string name="btn_signup">Sign up</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="have_account">Already have an account?</string>
+    <string name="err_name_required">Please enter your name.</string>
+    <string name="err_email_invalid">Enter a valid email address.</string>
+    <string name="err_password_short">Password must be at least 6 characters.</string>
+    <string name="err_password_mismatch">Passwords do not match.</string>
+    <string name="err_email_taken">This email already has an account.</string>
+    <string name="err_login_failed">Incorrect email or password.</string>
+    <string name="msg_account_created">Account created</string>
+    <string name="account_title">Account</string>
+    <string name="logout">Log out</string>
+    <string name="logged_in_as">Logged in as %1$s</string>
+    <string name="photo_tap_hint">Tap the photo to view it in full</string>
+    <string name="search_products">Search products by name</string>
+    <string name="mode_cloud">Cloud account • Email verification required</string>
+    <string name="mode_local">Local account • Data stays on this device</string>
+    <string name="signup_cloud_subtitle">Verify your email to access your products across devices.</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="send_reset">Send reset email</string>
+    <string name="reset_confirm">Send a password reset link to %1$s?</string>
+    <string name="reset_generic">If an eligible account exists, a reset link may be sent. Check your inbox.</string>
+    <string name="verify_email_title">Verify your email</string>
+    <string name="verify_email_message">Open the verification link in your inbox, then log in again.</string>
+    <string name="resend_verification">Resend email</string>
+    <string name="verification_sent">Verification email sent. Open the link, then log in.</string>
+    <string name="verification_send_failed">Account created. Log in and resend the verification email.</string>
+    <string name="sync_connecting">Syncing products...</string>
+    <string name="sync_ready">Cloud synced</string>
+    <string name="sync_offline">No internet connection. Showing saved data.</string>
+    <string name="sync_error">Unable to sync. Please try again.</string>
+    <string name="sync_saving">Saving to cloud…</string>
+    <string name="sync_delete">Deleting from cloud…</string>
+    <string name="sync_cache_failed">Cloud change saved. Reopen the product list to refresh.</string>
+    <string name="photo_zoom_hint">Pinch or double-tap to zoom • Drag to move</string>
+
+    <!-- Errors and feedback -->
+    <string name="err_password_required">Please enter your password.</string>
+    <string name="err_no_internet">No internet connection. Please reconnect and try again.</string>
+    <string name="err_too_many_attempts">Too many attempts. Please try again later.</string>
+    <string name="err_signin_failed">Unable to sign in. Please try again.</string>
+    <string name="err_signup_failed">Unable to create your account. Please try again.</string>
+    <string name="err_verification_failed">Unable to send the verification email. Please try again.</string>
+    <string name="err_save_failed">Unable to save the product. Please try again.</string>
+    <string name="err_delete_failed">Unable to delete the product. Please try again.</string>
+    <string name="err_load_failed">Unable to load your products. Please try again.</string>
+    <string name="err_photo_unprocessable">Unable to process this photo. Please choose another one.</string>
+    <string name="msg_product_unavailable">This product is no longer available.</string>
+    <string name="msg_notifications_blocked">Notifications are disabled. Enable them in your device settings.</string>
+    <string name="err_connection_lost">Connection lost. Please check your internet connection and try again.</string>
+    <string name="err_service_unavailable">The cloud service is temporarily unavailable. Please try again later.</string>
+    <string name="err_gallery_open">Unable to open the photo gallery. Please try again.</string>
+    <string name="err_photo_access">Unable to access this photo. Please choose another one.</string>
+    <string name="err_camera_open">Unable to open the camera. Please try again.</string>
+
+    <!-- Usability -->
+    <string name="remove_photo">Remove photo</string>
+    <string name="discard_title">Discard changes?</string>
+    <string name="discard_message">Your unsaved changes will be lost.</string>
+    <string name="keep_editing">Keep editing</string>
+    <string name="discard">Discard</string>
+    <string name="test_notif_title">Test notification</string>
+    <string name="test_notif_text">Your expiration reminders are working.</string>
+    <string name="ok">OK</string>
+    <string name="days_picker_desc">Warn %1$d days before. Tap to choose.</string>
+    <string name="show_password">Show password</string>
+    <string name="hide_password">Hide password</string>
+    <string name="clear_search">Clear search</string>
+    <string name="clear_filters">Clear filters</string>
+    <string name="select_category">Select a category</string>
+    <string name="err_category">Please select a category.</string>
+    <string name="notif_settings_title">Allow notifications</string>
+    <string name="notif_settings_message">Notifications are turned off for ExpiryGuard. To receive expiration reminders, turn them on in Android settings.</string>
+    <string name="open_settings">Open settings</string>
+    <string name="test_off_title">Notifications are off</string>
+    <string name="test_off_message">Enable expiry notifications to send a test notification.</string>
+    <string name="enable_notifications">Enable notifications</string>
+    <string name="empty_waiting_sync">Your products will appear here once the cloud sync completes.</string>
+    <string name="sync_retry_hint">Tap to try again</string>
+
+    <!-- Visual refresh -->
+    <string name="tagline">Keep track. Waste less.</string>
+    <string name="my_products">My products</string>
+    <string name="expires_on">Expires %1$s</string>
+    <string name="save_product">Save product</string>
+    <string name="label_photo_optional">Photo (optional)</string>
+    <string name="required_fields_note">All fields are required.</string>
+    <string name="label_full_name_required">Full name *</string>
+    <string name="label_email_required">Email *</string>
+    <string name="label_password_required">Password *</string>
+    <string name="label_confirm_password_required">Confirm password *</string>
+    <string name="product_name_required">Product name *</string>
+    <string name="category_required">Category *</string>
+    <string name="expiration_date_required">Expiration date *</string>
+    <string name="notifications_section">Notifications</string>
+
+    <!-- Edit account name -->
+    <string name="edit_name">Edit name</string>
+    <string name="msg_name_updated">Name updated successfully.</string>
+    <string name="msg_name_local_sync_pending">Name updated online. Local sync pending.</string>
+    <string name="err_name_update_failed">Unable to update your name. Please try again.</string>
+</resources>

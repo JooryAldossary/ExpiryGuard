@@ -1,0 +1,10 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+
+# Each team member uses the same Firebase project configuration.
+/app/google-services.json

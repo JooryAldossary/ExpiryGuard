@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_margin">20dp</dimen>
+    <dimen name="touch_target">48dp</dimen>
+    <dimen name="gap">8dp</dimen>
+    <dimen name="list_gap">0dp</dimen>
+    <dimen name="card_radius">6dp</dimen>
+    <dimen name="field_radius">0dp</dimen>
+    <dimen name="field_height">52dp</dimen>
+    <dimen name="button_height">52dp</dimen>
+    <!-- Side padding of the login / sign-up forms (wider on tablets, see values-sw600dp) -->
+    <dimen name="auth_side_padding">28dp</dimen>
+    <!-- Product photo on the details screen -->
+    <dimen name="hero_min_height">140dp</dimen>
+    <dimen name="hero_max_height">420dp</dimen>
+    <dimen name="hero_empty_height">160dp</dimen>
+    <dimen name="control_radius">4dp</dimen>
+    <dimen name="tile_min_height">76dp</dimen>
+    <dimen name="section_gap">20dp</dimen>
+    <dimen name="field_icon_padding">12dp</dimen>
+    <dimen name="splash_logo">96dp</dimen>
+    <dimen name="auth_logo">64dp</dimen>
+    <dimen name="tile_radius">0dp</dimen>
+    <dimen name="tile_band_height">26dp</dimen>
+    <dimen name="tile_icon_size">22dp</dimen>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Content of the "Edit name" dialog (title and buttons come from the dialog itself) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="24dp">
+
+    <TextView
+        style="@style/EG.Label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:labelFor="@+id/etEditName"
+        android:text="@string/label_full_name" />
+
+    <EditText
+        android:id="@+id/etEditName"
+        style="@style/EG.Field.Icon"
+        android:autofillHints="name"
+        android:drawableStart="@drawable/ic_person"
+        android:hint="@string/hint_full_name"
+        android:imeOptions="actionDone"
+        android:inputType="textPersonName|textCapWords" />
+
+    <TextView
+        android:id="@+id/tvEditNameError"
+        style="@style/EG.Error"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" />
+</LinearLayout>
