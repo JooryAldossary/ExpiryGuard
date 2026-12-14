@@ -64,11 +64,11 @@ The bundled Lora fonts are distributed under the [SIL Open Font License 1.1](Exp
 
 Developed collaboratively as part of the Mobile Application Programming course at Imam Abdulrahman Bin Faisal University.
 
-- Joory Ali Aldossary
-- Kholod Alawi Alattas
-- Ameera Jaber Alrashdi
-- Fatimah Ameen Almomen
-- Fatimah Ali Alzayer
+- Joory Aldossary
+- Kholod Alattas
+- Ameera Alrashdi
+- Fatimah Almomen
+- Fatimah Alzayer
 
 ## Future improvements
 
