@@ -44,16 +44,21 @@ The mode is selected at build time. Cloud product changes require connectivity, 
 
 ## Project presentation and source code
 
-The final Android Studio source files and presentation PDF are being prepared for upload to this portfolio repository. The setup instructions below apply to the completed application once those files are available.
+- [Android Studio source code](ExpiryGuard/)
+- [Project presentation (PDF)](ExpiryGuard.pdf)
+- [Detailed setup instructions](ExpiryGuard/README.md)
+- [Firebase setup guide](ExpiryGuard/FIREBASE_SETUP.md)
 
 ## Getting started
 
-1. Open the Android project folder in Android Studio (the folder containing `settings.gradle`).
+1. Clone this repository, then open the `ExpiryGuard/` folder in Android Studio (the folder containing `settings.gradle`).
 2. Use JDK 17 or a compatible JDK and install Android SDK 34.
 3. Sync Gradle and run the app on an emulator or an Android device running API 26 or above.
 4. Local Mode needs no Firebase setup. For Cloud Mode, configure your own Firebase project, enable email/password authentication and Cloud Firestore, deploy the supplied security rules, and place your own `google-services.json` in the `app/` directory.
 
 The team's Firebase configuration is intentionally not included in the public portfolio.
+
+The bundled Lora fonts are distributed under the [SIL Open Font License 1.1](ExpiryGuard/LICENSE-Lora.txt).
 
 ## Contributors
 
